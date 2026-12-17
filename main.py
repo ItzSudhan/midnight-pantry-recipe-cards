@@ -17,12 +17,12 @@ INGREDIENTS
 
 METHOD
 1. Boil 1 litre of water. Cook the noodles for the packet time (instant ramen: 3 minutes).
-2. Meanwhile, stir everything else together in your serving bowl.
+2. Meanwhile, stir the other six ingredients together in your serving bowl.
 3. Spoon 3 tbsp (45 ml) of the boiling noodle water into the bowl. Whisk with a fork until smooth and glossy, like pouring cream.
 4. Drain the noodles, tip them into the bowl and toss for 30 seconds until every strand is coated. Too thick? Add 1 more tbsp of water.
 
 PRO TIP
-Don't skip the vinegar. Without it peanut sauce tastes flat and heavy; one teaspoon of any vinegar cuts the richness and makes it taste like takeaway.
+Don't skip the vinegar. Without it peanut sauce tastes flat and claggy; one teaspoon of any vinegar cuts the richness and wakes up the soy.
 """
 
 
