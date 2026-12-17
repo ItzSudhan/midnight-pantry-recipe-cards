@@ -4,26 +4,26 @@ import os
 LIMIT = 1000
 
 ENTRY = """MIDNIGHT TOMATO BUTTER PASTA
-Serves 1 | 15 min | one pot, one pan
+Serves 1 | 15 min
 
 INGREDIENTS
 100 g dried pasta, any shape
 1 litre water + 1 tsp salt
 2 tbsp (30 g) tomato paste
 20 g butter (or 1 tbsp olive oil)
-1 garlic clove, sliced
+1 garlic clove, sliced (or 1/4 tsp garlic powder)
 1/4 tsp chilli flakes
 20 g grated parmesan (optional)
 
 METHOD
-1. Boil the pasta in the salted water 1 minute less than the packet says. Scoop out a mug of the water before draining.
+1. Boil the pasta in the salted water 1 minute short of the packet time. Save a mug of the starchy water (your cream), then drain.
 2. Meanwhile, melt the butter in a pan on medium. Add garlic and chilli; sizzle 30 seconds.
-3. Add the paste. Stir and fry 2 minutes until it turns from bright red to brick red.
-4. Add 60 ml pasta water and stir to a glossy sauce. Add the pasta and toss 1 minute on low, adding splashes of water until it coats every piece.
-5. Off the heat, stir in the cheese. Eat from the pan.
+3. Add the paste. Stir and fry 2 minutes, until bright red turns brick red.
+4. Add 60 ml pasta water; stir to a glossy sauce. Add the pasta; toss 1 minute on low, splashing in water until every piece is coated.
+5. Off the heat, stir in the cheese. Too sharp? Add a pinch of sugar.
 
 PRO TIP
-Cook the pasta in just 1 litre of water: the starchier water binds butter and paste into a creamy sauce with no cream.
+Don't skip brick red. Raw paste tastes tinny; frying it in fat caramelises its sugars, so 15 minutes tastes like an hour of simmering.
 """
 
 
