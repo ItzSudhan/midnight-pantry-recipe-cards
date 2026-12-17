@@ -3,26 +3,28 @@ import os
 
 LIMIT = 1000
 
-ENTRY = """MIDNIGHT PEANUT SESAME NOODLES
-Serves 1 | 10 min | 1 pot + your bowl
+ENTRY = """MIDNIGHT EGG FRIED RICE
+Rescues leftover rice | Serves 1 | 10 min | 1 frying pan
 
 INGREDIENTS
-100 g dried noodles (or 1 instant ramen block, sachet binned)
-2 tbsp (30 g) peanut butter, smooth or crunchy
-1 tbsp soy sauce
-1 tsp vinegar (rice, cider or white)
-1 tsp sugar or honey
-1/2 tsp chilli flakes (or 1 tsp chilli oil)
-1 tsp sesame oil (optional)
+300 g (2 cups) cold cooked rice, clumps crumbled
+2 eggs, beaten
+1 tbsp neutral oil
+1 garlic clove, chopped (or 1/4 tsp garlic powder)
+4 tsp soy sauce
+1/2 tsp sugar
+Optional: handful of frozen peas, 1/2 tsp sesame oil
+
+RATIO: per 1 cup of rice, 1 egg and 2 tsp soy sauce.
 
 METHOD
-1. Boil 1 litre of water. Cook the noodles for the packet time (instant ramen: 3 minutes).
-2. Meanwhile, stir the other six ingredients together in your serving bowl.
-3. Spoon 3 tbsp (45 ml) of the boiling noodle water into the bowl. Whisk with a fork until smooth and glossy, like pouring cream.
-4. Drain the noodles, tip them into the bowl and toss for 30 seconds until every strand is coated. Too thick? Add 1 more tbsp of water.
+1. Heat the oil in your largest frying pan on high until it shimmers, about 1 minute.
+2. Pour in the eggs. Stir for 20 seconds, until just set but still glossy. Push them to one side.
+3. Add the rice, garlic and peas. Press flat, leave 1 minute to crisp, then toss. Repeat 3 times (4 minutes) until every grain is hot.
+4. Pour the soy around the hot edge of the pan so it sizzles, add the sugar and toss everything together for 30 seconds. Off the heat, add the sesame oil.
 
 PRO TIP
-Don't skip the vinegar. Without it peanut sauce tastes flat and claggy; one teaspoon of any vinegar cuts the richness and wakes up the soy.
+Only fresh rice? Spread it thin on a plate and microwave it uncovered for 2 minutes. Dry grains fry; wet grains steam into mush.
 """
 
 
