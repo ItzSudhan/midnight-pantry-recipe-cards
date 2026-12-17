@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/ItzSudhan/midnight-pantry-recipe-cards/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9)
 [![reward](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/ItzSudhan/midnight-pantry-recipe-cards/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9)
 
-A midnight recipe card for peanut sesame noodles made only from shelf-stable staples (noodles, peanut butter, soy, vinegar, chilli), with exact amounts, four steps and one pro tip, under 1000 characters. `main.py` writes it to `entry.txt`.
+A midnight recipe card for egg fried rice that rescues leftover rice: one pan, ten minutes, exact amounts and a ratio line, four steps with heat and timing, and a pro tip for fresh rice, under 950 characters. `main.py` writes it to `entry.txt`.
 
 ## Run it
 
